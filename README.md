@@ -1,2 +1,3 @@
 # shukla
-Start
+My First Git
+Author-Divyam Shukla
